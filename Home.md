@@ -4,7 +4,7 @@
 
 Alarm Morning is the smart alarm clock app that makes managing the alarm clock easy.
 
-<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.21/01-calendar.png" alt="Alarm times for each calendar date" width="210">
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.21/01-calendar.png" alt="Alarm times for each calendar date" width="170">
 <img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.21/06-defaults.png" alt="Default alarm time for each weekday" width="170">
 <img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.21/04-ring.png" alt="Ringing alarm" width="170">
 <img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.21/07-settings.png" alt="Settings" width="170">
