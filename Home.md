@@ -27,9 +27,9 @@ On the other hand, the common features of other alarm clock apps are **features 
 * Check “the alarm is long enough before my first morning appointment” and reminds you.
 * User defined actions while ringing – on move, on shake (=on a strong and long move), on flip (device turned upside down), on button press.
 * Play fire alarm when the maximum period for snoozing elapses. Makes you really wake up after 30 minutes of snoozing.
-* Localization – the standard Android language and regional setting are insufficient, therefore user can set start of week (Monday vs Sundays), time format (22:11 vs 10:11pm) etc.
-* Integration with Google Voice – all you need is to say „set alarm time to 8“.
-* Integration with Calendar – automatically creates short morning appointments. Handles the situation when the appointment is changed in the calendar.
+* Localization. The standard Android language and regional setting are insufficient, therefore user can set start of week (Monday vs Sundays), time format (22:11 vs 10:11pm) etc.
+* Integration with Google Voice. All you need is to say „set alarm time to 8“.
+* Integration with Calendar. Automatically creates short morning appointments. Handles the situation when the appointment is changed in the calendar.
 * Widget on the home that shows next alarm time (or countdown) and allows a quick change.
 
 # How to use Alarm Morning
