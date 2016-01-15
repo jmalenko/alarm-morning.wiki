@@ -34,8 +34,19 @@ On the other hand, the common features of other alarm clock apps are **features 
 
 # How it all started
 
-The thinking about a smart alarm clock started after the authors disappointment with _all_ the alarm clock apps. The main issue was managing exceptions to my regular morning alarms.
+My thinking about a smart alarm clock started after the disappointment with _all_ the alarm clock apps. The main issue was managing exceptions to my regular morning alarms.
 
-The design was inspired by several principles.
-* The best interface is no interface. The idea is that things should do ordinary things without user interaction. The user attention is required only if something is wrong (a meeting starts only 10 minutes after the alarm time).
-* Streamline the basic task – set the alarm time of your morning alarm clock.
+I really hate doing the tasks manually when they may be automated.
+
+I have quite a regular schedule. I have to be at work at 9:00 am. However, I work on a project that has meetings that start at 8:00 am on the Monday and Thursday. Add the fact that the project meetings may be canceled or that I may have a personal event in the morning (like a dentist appointment).
+
+I created Alarm Morning to solve exactly this use case.
+
+The design was inspired by several principles:
+* [The best interface is no interface](http://www.theverge.com/2015/3/17/8103593/golden-krishna-best-interface-is-no-interface-excerpt). The idea is that things should do ordinary things without user interaction. The user attention is required only if something is wrong (a meeting starts only 10 minutes after the alarm time).
+* Maximize [Usability and User Experience](http://www.slideshare.net/domain7/ux-vs-usability).
+  * Current strategy is to optimize the basic task – manage your morning alarm clock.
+  * The strategy may shift based on the user feedback (and measures build into the app).
+
+# About the author
+The main author is Jaromír Malenko. This app was created to solve the author's real life problem (managing the alarm clock) and to practice programming (as he loves to do it but has little opportunities to do it).
