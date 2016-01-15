@@ -4,6 +4,12 @@
 
 Alarm Morning is the smart alarm clock app that makes managing the alarm clock easy.
 
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.21/01-calendar.png" alt="Alarm times for each calendar date" width="240">
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.21/06-defaults.png" alt="Default alarm time for each weekday" width="240">
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.21/04-ring.png" alt="Ringing alarm" width="240">
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.21/07-settings.png" alt="Settings" width="240">
+
+
 ## Features
 
 **Unique features** that minimize the alarm management and guarantee waking up in the morning:
@@ -36,7 +42,8 @@ On the other hand, the common features of other alarm clock apps are **features 
 
 1. Install from Google Play (once it is published) & run it.
 2. Set the default alarm time for each weekday.
-2. If needed, change the alarm time for a particular calendar date.
+3. If needed, change the alarm time for a particular calendar date.
+
 
 # How it all started
 
