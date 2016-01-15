@@ -1,8 +1,10 @@
-![Alarm Moring icon](https://raw.githubusercontent.com/jmalenko/alarm-morning/master/app/src/main/res/drawable-xxhdpi/ic_launcher.png)
+# Alarm Morning <img align="left" src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/app/src/main/res/drawable-xxhdpi/ic_launcher.png" alt="Icon">
 
-# About Alarm Morning
+**Alarm Morning is the smart alarm clock app that makes managing the alarm clock easy.**
 
-Alarm Morning is the smart alarm clock app that makes managing the alarm clock easy.
+&nbsp;
+
+# Screen shots
 
 <img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.21/01-calendar.png" alt="Alarm times for each calendar date" width="170">
 <img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.21/06-defaults.png" alt="Default alarm time for each weekday" width="170">
