@@ -1,0 +1,24 @@
+# Version 0.2 (released 2015-12-30)
+
+What's in this version:
+* New: Show **state of alarm** in calendar view. The states are:
+  * Default – the alarm time is derived from defaults; the state text is hidden for this state text;
+  * Changed – when the user changes the alarm time;
+  * Passed – when today's alarm time was in the past.
+* New: Show the **time to next alarm** by the next alarm in calendar view.
+* New: Show the **toast with time to next alarm** when the alarm time is changed in calendar view.
+* New: Show the alarm time in grey if the alarm time is was in the past.
+* New: **Skip lock screen when alarm goes off**.
+* Changed: Changed icon.
+* Changed: Periodically refresh calendar view to update current date and time to next alarm
+* Changed: Layout (colors, margins)
+
+
+# Version 0.1 (released 2015-12-22)
+
+The application with the basic set of features:
+
+* New: **Defaults** – View and change the default alarm time for each day of week. Alarm can be unset.
+* New: **Calendar** – View the alarm time for each calendar day. The alarm time is derived from the defaults. The alarm time can be changed to another time or turned off. Calendar shows next 30 days.
+* New: **Ring** – The alarm goes off on the correct time. The volume is set to maximum while the ring tone is playing. User can dismiss the alarm.
+* New: **Settings** – Set ring tone.
