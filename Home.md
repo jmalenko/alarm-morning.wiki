@@ -38,12 +38,6 @@ On the other hand, the common features of other alarm clock apps are **features 
 * Integration with Calendar. Automatically creates short morning appointments. Handles the situation when the appointment is changed in the calendar.
 * Widget on the home that shows next alarm time (or countdown) and allows a quick change.
 
-# How to use Alarm Morning
-
-1. Install from Google Play (once it is published) & run it.
-2. Set the default alarm time for each weekday.
-3. If needed, change the alarm time for a particular calendar date.
-
 
 # How it all started
 
