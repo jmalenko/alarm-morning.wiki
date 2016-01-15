@@ -1,8 +1,6 @@
-# Alarm Morning <img align="left" src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/app/src/main/res/drawable-xxhdpi/ic_launcher.png" alt="Icon">
+# Alarm Morning <img align="left" src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/app/src/main/res/drawable-hdpi/ic_launcher.png" alt="Icon">
 
 **Alarm Morning is the smart alarm clock app that makes managing the alarm clock easy.**
-
-&nbsp;
 
 # Screen shots
 
