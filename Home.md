@@ -1,4 +1,4 @@
-Welcome to the Alarm Morning wiki!
+![Alarm Moring icon](https://raw.githubusercontent.com/jmalenko/alarm-morning/master/app/src/main/res/drawable-xxhdpi/ic_launcher.png)
 
 # About Alarm Morning
 
@@ -31,6 +31,12 @@ On the other hand, the common features of other alarm clock apps are **features 
 * Integration with Google Voice – all you need is to say „set alarm time to 8“.
 * Integration with Calendar – automatically creates short morning appointments. Handles the situation when the appointment is changed in the calendar.
 * Widget on the home that shows next alarm time (or countdown) and allows a quick change.
+
+# How to use Alarm Morning
+
+1. Install from Google Play (once it is published) & run it.
+2. Set the default alarm time for each weekday.
+2. If needed, change the alarm time for a particular calendar date.
 
 # How it all started
 
