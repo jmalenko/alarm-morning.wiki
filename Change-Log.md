@@ -1,3 +1,12 @@
+# Version 0.21 (released 2016-01-15)
+
+What's in this version:
+* Changed: Layout (colors, icons in menu)
+* Fix: The calendar always starts with current date (the calendar rows are shifted when date changes).
+
+The Home and Changelog pages created in Wiki.
+
+
 # Version 0.2 (released 2015-12-30)
 
 What's in this version:
@@ -13,6 +22,7 @@ What's in this version:
 * Changed: Periodically refresh calendar view to update current date and time to next alarm
 * Changed: Layout (colors, margins)
 
+Note that manifest (incorrectly) contains the version name 0.1.
 
 # Version 0.1 (released 2015-12-22)
 
