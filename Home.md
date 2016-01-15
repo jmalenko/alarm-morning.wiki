@@ -2,7 +2,7 @@
 
 # About Alarm Morning
 
-Alarm Morning is the smart alarm clock app that makes managing the alarm clock easy and wakes you up.
+Alarm Morning is the smart alarm clock app that makes managing the alarm clock easy.
 
 ## Features
 
