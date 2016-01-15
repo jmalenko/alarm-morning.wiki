@@ -1,7 +1,7 @@
 # How to use
 
-1. Set default alarm time for each weekday
-2. Optional: Change alarm time for a particular date
+1. Set the default alarm time for each weekday.
+2. Optional: Change alarm time for a particular calendar date.
 
 # Description of all screens
 
