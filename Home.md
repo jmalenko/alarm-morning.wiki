@@ -21,7 +21,7 @@ Current version is [0.21](https://github.com/jmalenko/alarm-morning/blob/master/
   * Customizable – ring tone or music, max volume, increasing volume (fade in), vibration, snoozing …
   * Reliable – several technological check to make sure he alarm goes off
 
-On the other hand, the common features of other alarm clock apps are **features intentionally not implemented**:
+On the other hand, some of the usual features of the other alarm clock apps are **features intentionally not implemented**:
 * Set two alarm clocks on one day. (Do you wake up more than once in the morning? Note that you can set a new alarm time for an afternoon nap once the morning alarm has passed.)
 * Customize the alarm for each day. (Do you really want to hear one ringtone on Monday and another on Tuesday?)
 * Barriers (like math problems and puzzles that need to be solved) to dismissing the alarm. (You really cannot trust yourself?)
@@ -43,13 +43,13 @@ On the other hand, the common features of other alarm clock apps are **features 
 
 # How it all started
 
-My thinking about a smart alarm clock started after the disappointment with _all_ the alarm clock apps. The main issue was managing exceptions to my regular morning alarms.
+My thinking about a smart alarm clock started after the disappointment with _all_ the alarm clock apps. My main hassle  was managing exceptions to my regular morning alarms.
 
 I really hate doing the tasks manually when they may be automated.
 
 I have quite a regular schedule. I have to be at work at 9:00 am. However, I work on a project that has meetings that start at 8:00 am on the Monday and Thursday. Add the fact that the project meetings may be canceled or that I may have a personal event in the morning (like a dentist appointment).
 
-I created Alarm Morning to solve exactly this use case.
+Therefore, I created Alarm Morning to solve exactly this use case.
 
 The design was inspired by several principles:
 * [The best interface is no interface](http://www.theverge.com/2015/3/17/8103593/golden-krishna-best-interface-is-no-interface-excerpt). The idea is that things should do ordinary things without user interaction. The user attention is required only if something is wrong (a meeting starts only 10 minutes after the alarm time).
