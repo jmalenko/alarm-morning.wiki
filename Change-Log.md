@@ -1,3 +1,17 @@
+# Version 0.3 (released 2016-02-16)
+
+What's in this version:
+* New: Snooze alarm
+* New: Notifications
+  * Notification appears before the alarm time (advance time is configurable)
+  * Allows actions: Dismiss alarm before alarm time, dismiss alarm, snooze alarm
+* New: Settings for alarm - max volume, increasing volume, vibrate, snooze time
+* New: Link to website
+* Changed: Ringing is in full-screen
+* Changed: If alarm time is set on a particular day to the same value as the default, then the text "Changed" is not displayed by the day
+* Changed: One accent color is consistently used
+
+
 # Version 0.21 (released 2016-01-15)
 
 What's in this version:
