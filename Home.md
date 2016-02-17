@@ -15,11 +15,11 @@ Current version is [0.21](https://github.com/jmalenko/alarm-morning/blob/master/
 ## Features
 
 **Unique features** that minimize the alarm management and guarantee waking up in the morning:
-* Set the default alarm time for each weekday. Most people have regular schedule that is set once (and may be changed for a particular calendar day).
-* The alarm time for a particular date is derived from the default alarm time of the weekday. This alarm time can be quickly changed (or disabled).
-* The **usual features** of an alarm clocks are implemented too:
-  * Customizable – ring tone or music, max volume, increasing volume (fade in), vibration, snoozing …
-  * Reliable – several technological check to make sure he alarm goes off
+* **Set the default alarm time for each weekday**. Most people have regular schedule that is set once (and may be changed for a particular calendar day).
+* **The alarm time for a particular date is derived from the default alarm time of the weekday**. This alarm time can be quickly changed (or disabled).
+* The usual features of an alarm clocks are implemented too:
+  * **Customizable** – ring tone or music, max volume, increasing volume (fade in), vibration, snoozing …
+  * **Reliable** – several technological check to make sure he alarm goes off
 
 On the other hand, some of the usual features of the other alarm clock apps are **features intentionally not implemented**:
 * Set two alarm clocks on one day. (Do you wake up more than once in the morning? Note that you can set a new alarm time for an afternoon nap once the morning alarm has passed.)
