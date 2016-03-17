@@ -19,9 +19,8 @@ Current version is [0.4](https://github.com/jmalenko/alarm-morning/raw/master/ar
 * **The alarm time for a particular date is derived from the default alarm time of the weekday**. This alarm time can be quickly changed (or disabled).
 * **Mute the alarm when phone moves** (and the alarm is ringing).  This prevents waking up your partner while you are turning the alarm off.
 * **Widget** on the home that shows next alarm time (or countdown) and allows a quick change.
-* The usual features of an alarm clocks are implemented too:
-  * **Customizable** – ring tone or music, max volume, increasing volume (fade in), vibration, snoozing …
-  * **Reliable** – several technological check to make sure he alarm goes off
+* **Customizable** – ring tone or music, max volume, increasing volume (fade in), vibration, snoozing …
+* **Reliable** – several technological check to make sure he alarm goes off
 
 On the other hand, some of the usual features of the other alarm clock apps are **features intentionally not implemented**:
 * Set two alarm clocks on one day. (Do you wake up more than once in the morning? Note that you can set a new alarm time for an afternoon nap once the morning alarm has passed.)
