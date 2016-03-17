@@ -30,7 +30,6 @@ On the other hand, some of the usual features of the other alarm clock apps are 
 **Features to be implemented** in later versions (during 2016):
 * **Nap alarm**. Quickly set and alarm 30 minutes from now.
 * **Off days**. The alarm is automatically disabled on state or bank holidays. We keep the list of off days for several countries.
-* **Mute the alarm when phone moves** (and the alarm is ringing).  This prevents waking up your partner while you are turning the alarm off.
 * **Reminds you (at 10pm in the evening) to change the alarm time for the next day**. Useful if you get up at different times.
 * **Check “the alarm is long enough before my first morning appointment” and reminds you**.
 * **User defined actions while ringing** – on move, on shake (=on a strong and long move), on flip (device turned upside down), on button press.
@@ -38,6 +37,7 @@ On the other hand, some of the usual features of the other alarm clock apps are 
 * **Localization**. The standard Android language and regional setting are insufficient, therefore user can set start of week (Monday vs Sundays), time format (22:11 vs 10:11pm) etc.
 * **Integration with Google Voice**. All you need is to say „set alarm time to 8“.
 * **Integration with Calendar**. Automatically creates short morning appointments. Handles the situation when the appointment is changed in the calendar.
+* **Mute the alarm when phone moves** (and the alarm is ringing).  This prevents waking up your partner while you are turning the alarm off.
 * **Widget** on the home that shows next alarm time (or countdown) and allows a quick change.
 
 
