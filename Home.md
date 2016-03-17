@@ -18,6 +18,7 @@ Current version is [0.4](https://github.com/jmalenko/alarm-morning/raw/master/ar
 * **Set the default alarm time for each weekday**. Most people have regular schedule that is set once (and may be changed for a particular calendar day).
 * **The alarm time for a particular date is derived from the default alarm time of the weekday**. This alarm time can be quickly changed (or disabled).
 * **Mute the alarm when phone moves** (and the alarm is ringing).  This prevents waking up your partner while you are turning the alarm off.
+* **User defined actions while ringing** – on move, on shake (=on a strong and long move), on flip (device turned upside down), on button press.
 * **Widget** on the home that shows next alarm time (or countdown) and allows a quick change.
 * **Customizable** – ring tone or music, max volume, increasing volume (fade in), vibration, snoozing…
 * **Reliable** – several technological check to make sure he alarm goes off.
@@ -33,7 +34,6 @@ On the other hand, some of the usual features of the other alarm clock apps are 
 * **Off days**. The alarm is automatically disabled on state or bank holidays. We keep the list of off days for several countries.
 * **Reminds you (at 10pm in the evening) to change the alarm time for the next day**. Useful if you get up at different times.
 * **Check “the alarm is long enough before my first morning appointment” and reminds you**.
-* **User defined actions while ringing** – on move, on shake (=on a strong and long move), on flip (device turned upside down), on button press.
 * **Play fire alarm when the maximum period for snoozing elapses**. Makes you really wake up after 30 minutes of snoozing.
 * **Localization**. The standard Android language and regional setting are insufficient, therefore user can set start of week (Monday vs Sundays), time format (22:11 vs 10:11pm) etc.
 * **Integration with Google Voice**. All you need is to say „set alarm time to 8“.
