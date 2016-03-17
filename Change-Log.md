@@ -1,3 +1,22 @@
+# Version 0.4 (released 2016-03-17)
+
+What's in this version:
+* Changed: Revamped ring screen - show more information (date, alarm time)
+* New: Slide to dismiss alarm (on ring screen)
+* New: "Mute alarm for 10 seconds". This stops ringtone and vibration for 10 seconds.
+* New: Events that can be configured when ringing
+  * on hardware key press
+  * on move
+  * on flip (turn upside down)
+  * on shake
+  * on proximity
+* New: Nap time: 1. new setting, 2. when setting the alarm time for today and 
+* New: Alarm Clock in Android
+* New: Widget with next alarm
+* New: When a default is changed, ask to change other defaults that are set to the same alarm time 
+* New: Use context menu in Calandar and Defaults
+
+
 # Version 0.3 (released 2016-02-16)
 
 What's in this version:
