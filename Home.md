@@ -2,7 +2,9 @@
 
 **Alarm Morning is the smart alarm clock app that makes managing the alarm clock easy.**
 
-Current version is [0.4](https://github.com/jmalenko/alarm-morning/raw/master/artifact/releases/Alarm%20Morning%20v0.4.apk), released on 2016-03-17. [Change Log](https://github.com/jmalenko/alarm-morning/wiki/Change-Log)
+Current version is 0.4, released on 2016-03-17. [Change Log](https://github.com/jmalenko/alarm-morning/wiki/Change-Log)
+
+Download the [APK](https://github.com/jmalenko/alarm-morning/raw/master/artifact/releases/Alarm%20Morning%20v0.4.apk) or from [<img src="https://play.google.com/intl/en_us/badges/images/apps/en-play-badge.png" alt="Play Store badge" width="170">](https://play.google.com/store/apps/details?id=cz.jaro.alarmmorning).
 
 # Screen shots
 
@@ -36,7 +38,7 @@ On the other hand, some of the usual features of the other alarm clock apps are 
 * **Check “the alarm is long enough before my first morning appointment” and reminds you**.
 * **Play fire alarm when the maximum period for snoozing elapses**. Makes you really wake up after 30 minutes of snoozing.
 * **Localization**. The standard Android language and regional setting are insufficient, therefore user can set start of week (Monday vs Sundays), time format (22:11 vs 10:11pm) etc.
-* **Integration with Google Voice**. All you need is to say „set alarm time to 8“.
+* **Integration with Google Voice**. All you need is to say „set alarm time to eight“.
 * **Integration with Calendar**. Automatically creates short morning appointments. Handles the situation when the appointment is changed in the calendar.
 
 
