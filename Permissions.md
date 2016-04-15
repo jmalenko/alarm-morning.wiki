@@ -8,7 +8,7 @@ Required to set the alarm when device starts.
 
 Required to properly start ringing on the alarm time.
 
-Required to prevent lock screen while ringing.
+Required to prevent screen from dimming while ringing.
 
 **Control vibration (VIBRATE)**
 
