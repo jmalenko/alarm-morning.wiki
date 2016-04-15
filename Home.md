@@ -14,7 +14,7 @@ Download the [APK](https://github.com/jmalenko/alarm-morning/raw/master/artifact
 <img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.4/40-settings.png" alt="Settings" width="170">
 
 
-## Features
+# Features
 
 **Unique features** that minimize the alarm management and guarantee waking up in the morning:
 * **Set the default alarm time for each weekday**. Most people have regular schedule that is set once (and may be changed for a particular calendar day).
