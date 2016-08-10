@@ -4,7 +4,7 @@
 
 Current version is 0.5, released on 2016-08-10. [Change Log](https://github.com/jmalenko/alarm-morning/wiki/Change-Log)
 
-Download the [APK](https://github.com/jmalenko/alarm-morning/raw/master/artifact/releases/Alarm%20Morning%20v0.4.apk) or from [<img src="https://play.google.com/intl/en_us/badges/images/apps/en-play-badge.png" alt="Play Store badge" width="170">](https://play.google.com/store/apps/details?id=cz.jaro.alarmmorning).
+Download the [APK](https://github.com/jmalenko/alarm-morning/raw/master/artifact/releases/Alarm%20Morning%20v0.5.apk) or from [<img src="https://play.google.com/intl/en_us/badges/images/apps/en-play-badge.png" alt="Play Store badge" width="170">](https://play.google.com/store/apps/details?id=cz.jaro.alarmmorning).
 
 # Screen shots
 
