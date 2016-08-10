@@ -2,7 +2,7 @@
 
 **Alarm Morning is the smart alarm clock app that makes managing the alarm clock easy.**
 
-Current version is 0.4, released on 2016-03-17. [Change Log](https://github.com/jmalenko/alarm-morning/wiki/Change-Log)
+Current version is 0.5, released on 2016-08-10. [Change Log](https://github.com/jmalenko/alarm-morning/wiki/Change-Log)
 
 Download the [APK](https://github.com/jmalenko/alarm-morning/raw/master/artifact/releases/Alarm%20Morning%20v0.4.apk) or from [<img src="https://play.google.com/intl/en_us/badges/images/apps/en-play-badge.png" alt="Play Store badge" width="170">](https://play.google.com/store/apps/details?id=cz.jaro.alarmmorning).
 
@@ -22,8 +22,9 @@ Download the [APK](https://github.com/jmalenko/alarm-morning/raw/master/artifact
 * **Mute the alarm when phone moves** (and the alarm is ringing).  This prevents waking up your partner while you are turning the alarm off.
 * **User defined actions while ringing** – on move, on shake (=on a strong and long move), on flip (device turned upside down), on button press.
 * **Widget** on the home that shows next alarm time (or countdown) and allows a quick change.
-* **Customizable** – ring tone or music, max volume, increasing volume (fade in), vibration, snoozing…
-* **Reliable** – several technological check to make sure he alarm goes off.
+* **Localization**. Correctly use start of week (Monday vs Sundays), weekdays, time format (22:11 vs 10:11pm) etc.
+* **Customizable**. Set ring tone or music, max volume, increasing volume (fade in), vibration, snoozing…
+* **Reliable**. Several technological checks to make sure he alarm goes off.
 
 On the other hand, some of the usual features of the other alarm clock apps are **features intentionally not implemented**:
 * Set two alarm clocks on one day. (Do you wake up more than once in the morning? Note that you can set a new alarm time for an afternoon nap once the morning alarm has passed.)
@@ -37,7 +38,6 @@ On the other hand, some of the usual features of the other alarm clock apps are 
 * **Reminds you (at 10pm in the evening) to change the alarm time for the next day**. Useful if you get up at different times.
 * **Check “the alarm is long enough before my first morning appointment” and reminds you**.
 * **Play fire alarm when the maximum period for snoozing elapses**. Makes you really wake up after 30 minutes of snoozing.
-* **Localization**. The standard Android language and regional setting are insufficient, therefore user can set start of week (Monday vs Sundays), time format (22:11 vs 10:11pm) etc.
 * **Integration with Google Voice**. All you need is to say „set alarm time to eight“.
 * **Integration with Calendar**. Automatically creates short morning appointments. Handles the situation when the appointment is changed in the calendar.
 
