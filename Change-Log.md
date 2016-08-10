@@ -1,3 +1,15 @@
+# Version 0.5 (released 2016-08-10)
+
+What's in this version:
+* Appearance in Calendar - color weekend days in different color
+* Appearance in Defaults - color weekend days in different color
+* Localization in Defaults - week starts with proper day (Sunday vs Monday)
+* Localization in Defaults - sort weekdays in natural order in the dialogue
+* Ring - next appointment is XXX
+* Widget - fit content into 1x1 block
+* Localization to Czech – strings, day starts with uppercase, format of date (dd.mm.), format of time (hh:mm) 
+* Bug fixes
+
 # Version 0.4 (released 2016-03-17)
 
 What's in this version:
