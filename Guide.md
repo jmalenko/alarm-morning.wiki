@@ -7,25 +7,25 @@
 
 The main screen is Calendar. Here you see the alarms for each calendar day. The alarm times are derived from the defaults (see second screen) and may be changed for a particular calendar day.
 
-<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.4/01-calendar.png" alt="Alarm times for each calendar date" width="270">
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.5/01-calendar.png" alt="Alarm times for each calendar date" width="270">
 
 The default alarm time for each weekday can be set on another screen.
 
-<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.4/30-defaults.png" alt="Default alarm time for each weekday" width="270">
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.5/30-defaults.png" alt="Default alarm time for each weekday" width="270">
 
 The ring screen appears when the alarm goes off.
 
-<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.4/05-ring.png" alt="Ringing alarm" width="270">
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.5/05-ring.png" alt="Ringing alarm" width="270">
 
 There are many settings.
 
-<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.4/40-settings.png" alt="Settings" width="270">
-<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.4/41-settings.png" alt="Settings" width="270">
-<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.4/42-settings.png" alt="Settings" width="270">
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.5/40-settings.png" alt="Settings" width="270">
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.5/41-settings.png" alt="Settings" width="270">
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.5/42-settings.png" alt="Settings" width="270">
 
 The screens are accessible from the menu.
 
-<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.4/19-menu.png" alt="Menu" width="270">
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.5/19-menu.png" alt="Menu" width="270">
 
 # Features
 
@@ -33,42 +33,42 @@ The screens are accessible from the menu.
 
 Next to the day with the upcoming alarm, there is a "time to next alarm" indicator which is constantly updated. The indicator shows only the most significant units (days, hours, minutes).
 
-<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.4/02-calendar with notification (minutes).png" alt="Next alarm in hours" width="270">
-<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.4/03-calendar with notification (seconds).png" alt="Next alarm in minutes" width="270">
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.5/02-calendar with notification (minutes).png" alt="Next alarm in hours" width="270">
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.5/03-calendar with notification (seconds).png" alt="Next alarm in minutes" width="270">
 
 When the alarm is passed (was dismissed) then that particular day is disabled.
 
-<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.4/08-calendar after passed alarm.png" alt="Calendar with a passed alarm" width="270">
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.5/08-calendar after passed alarm.png" alt="Calendar with a passed alarm" width="270">
 
 
 ## Change the alarm time
 
 You can adjust the alarm time after touching on the particular day. The fact that the alarm time is changed (and differs from the default alarm time) is indicated by the word "Changed".
 
-<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.4/09-change time.png" alt="Change time" width="270">
-<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.4/10-calendar with changed alarm.png" alt="Calendar with a changed time" width="270">
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.5/09-change time.png" alt="Change time" width="270">
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.5/10-calendar with changed alarm.png" alt="Calendar with a changed time" width="270">
 
 By touching and holding you display a context menu from the alarm can be disabled.
 
-<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.4/20-calendar context menu.png" alt="Calendar context menu" width="270">
-<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.4/31-defaults context menu.png" alt="Defaults context menu" width="270">
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.5/20-calendar context menu.png" alt="Calendar context menu" width="270">
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.5/31-defaults context menu.png" alt="Defaults context menu" width="270">
 
 When you set and alarm time for a particular date, then a toast (a message in the lower part of the screen that blinks for few seconds) is displayed with "time to the alarm".
 
-<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.4/21-toast about the changed alarm.png" alt="Toast about the changed alarm" width="270">
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.5/21-toast about the changed alarm.png" alt="Toast about the changed alarm" width="270">
 
 When you set and alarm time for a weekday and there are other other weekdays which were set to the same alarm time, then a dialogue asks to change the alarm time on such weekdays as well.
 
-<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.4/32-dialog to change others.png" alt="Dialog to change others" width="270">
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.5/32-dialog to change others.png" alt="Dialog to change others" width="270">
 
 
 ## Notifications
 
 The notification appears 2 hours before the alarm time (this can be changed in the settings) and allows controlling the alarm – dismissing the alarm before the alarm time, snoozing and dimissing (when the alarm rings).
 
-<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.4/04-notification before ringing.png" alt="Notification before alarm time" width="270">
-<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.4/06-notification when ringing.png" alt="Notification when ringing" width="270">
-<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.4/07-notification when snoozed.png" alt="Notification when snoozed" width="270">
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.5/04-notification before ringing.png" alt="Notification before alarm time" width="270">
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.5/06-notification when ringing.png" alt="Notification when ringing" width="270">
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.5/07-notification when snoozed.png" alt="Notification when snoozed" width="270">
 
 A notification informs about unusual situations.
 
@@ -79,11 +79,11 @@ A notification informs about unusual situations.
 
 In recent versions, Android supports the alarm clock. Information about such an alarm clock is displayed at prominent system places. like lock screen and notification.
 
-<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.4/60-system alarm clock in lock screen.png" alt="System alarm clock in lock screen" width="270">
-<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.4/61-system alarm clock in notifications.png" alt="System alarm clock in notifications" width="270">
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.5/60-system alarm clock in lock screen.png" alt="System alarm clock in lock screen" width="270">
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.5/61-system alarm clock in notifications.png" alt="System alarm clock in notifications" width="270">
 
 ## Widget
 
 The widget shows the alarm time of the next alarm. After clicking the calendar is displayed.
 
-<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.4/70-widget.png" alt="Widget" width="270">
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.5/70-widget.png" alt="Widget" width="270">
