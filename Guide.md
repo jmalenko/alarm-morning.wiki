@@ -62,6 +62,11 @@ When you set and alarm time for a weekday and there are other other weekdays whi
 <img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.5/32-dialog to change others.png" alt="Dialog to change others" width="270">
 
 
+## Localization for any region
+
+The appearance respects the regional specifics. On the screenshots above, notice the correct use start of week (Monday vs Sunday), weekdays (eg. Iran has weekend only on Friday), date format (23.12. vs 12/23), time format (22:11 vs 10:11pm) etc.
+
+
 ## Notifications
 
 The notification appears 2 hours before the alarm time (this can be changed in the settings) and allows controlling the alarm – dismissing the alarm before the alarm time, snoozing and dimissing (when the alarm rings).
