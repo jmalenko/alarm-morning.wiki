@@ -22,7 +22,7 @@ Download the [APK](https://github.com/jmalenko/alarm-morning/raw/master/artifact
 * **Mute the alarm when phone moves** (and the alarm is ringing).  This prevents waking up your partner while you are turning the alarm off.
 * **User defined actions while ringing**. Actions include: snooze, dismiss, mute for 10 seconds. Events include: on move, on shake (=on a strong and long move), on flip (device turned upside down), on button press.
 * **Widget** on the home that shows next alarm time (or countdown) and allows a quick change.
-* **Localization**. Correct use start of week (Monday vs Sundays), weekdays, time format (22:11 vs 10:11pm) etc.
+* **Localization**. Correctly use start of week (Monday vs Sunday), weekdays, date format (23.12. vs 12/23), time format (22:11 vs 10:11pm) etc.
 * **Customizable**. Set ring tone or music, max volume, increasing volume (fade in), vibration, snoozing…
 * **Reliable**. Several technological checks to make sure he alarm goes off.
 
