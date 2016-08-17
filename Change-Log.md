@@ -1,3 +1,10 @@
+# Version 0.6 (released 2016-08-17)
+
+What's in this version:
+* Wizard created - automatically run on first start, allows quick setup
+* Appearance - weekend color adjusted to a darker shade
+* Fix - crashes on Marshmallow when the permissions are not set
+
 # Version 0.5 (released 2016-08-10)
 
 What's in this version:
