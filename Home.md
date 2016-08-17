@@ -2,9 +2,9 @@
 
 **Alarm Morning is the smart alarm clock app that makes managing the alarm clock easy.**
 
-Current version is 0.5, released on 2016-08-10. [Change Log](https://github.com/jmalenko/alarm-morning/wiki/Change-Log)
+Current version is 0.6, released on 2016-08-17. [Change Log](https://github.com/jmalenko/alarm-morning/wiki/Change-Log)
 
-Download the [APK](https://github.com/jmalenko/alarm-morning/raw/master/artifact/releases/Alarm%20Morning%20v0.5.apk) or from [<img src="https://play.google.com/intl/en_us/badges/images/apps/en-play-badge.png" alt="Play Store badge" width="170">](https://play.google.com/store/apps/details?id=cz.jaro.alarmmorning).
+Download the [APK](https://github.com/jmalenko/alarm-morning/raw/master/artifact/releases/Alarm%20Morning%20v0.6.apk) or from [<img src="https://play.google.com/intl/en_us/badges/images/apps/en-play-badge.png" alt="Play Store badge" width="170">](https://play.google.com/store/apps/details?id=cz.jaro.alarmmorning).
 
 # Screen shots
 
@@ -24,6 +24,7 @@ Download the [APK](https://github.com/jmalenko/alarm-morning/raw/master/artifact
 * **Widget** on the home that shows next alarm time (or countdown) and allows a quick change.
 * **Localization**. Correctly use start of week (Monday vs Sunday), weekdays, date format (23.12. vs 12/23), time format (22:11 vs 10:11pm) etc.
 * **Customizable**. Set ring tone or music, max volume, increasing volume (fade in), vibration, snoozing…
+* **First run wizard**. Quickly set alarm time on workdays, action while ringing and allow permissions.
 * **Reliable**. Several technological checks to make sure he alarm goes off.
 
 On the other hand, some of the usual features of the other alarm clock apps are **features intentionally not implemented**:
