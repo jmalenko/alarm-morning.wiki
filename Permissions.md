@@ -14,6 +14,6 @@ Required to prevent screen from dimming while ringing.
 
 Required for vibrating when alarm rings.
 
-**Read calendar READ_CALENDAR**
+**Read calendar (READ_CALENDAR)**
 
 Required to read the calendar events. The information about next appointment is shown while the alarm is ringing.
