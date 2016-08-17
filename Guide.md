@@ -66,6 +66,7 @@ When you set and alarm time for a weekday and there are other other weekdays whi
 
 The appearance respects the regional specifics. On the screenshots above, notice the correct use start of week (Monday vs Sunday), weekdays (eg. Iran has weekend only on Friday), date format (23.12. vs 12/23), time format (22:11 vs 10:11pm) etc.
 
+The screenshots are created with "English (United Kingdom)" locale.
 
 ## Notifications
 
@@ -92,3 +93,18 @@ In recent versions, Android supports the alarm clock. Information about such an 
 The widget shows the alarm time of the next alarm. After clicking the calendar is displayed.
 
 <img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.5/70-widget.png" alt="Widget" width="270">
+
+## Wizard
+
+The wizard is displayed on first start and lets the user quickly set the key settings.
+
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.6/81-wizard.png" alt="Widget" width="270">
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.6/82-wizard.png" alt="Widget" width="270">
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.6/83-wizard.png" alt="Widget" width="270">
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.6/84-wizard.png" alt="Widget" width="270">
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.6/85-wizard.png" alt="Widget" width="270">
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.6/86-wizard.png" alt="Widget" width="270">
+
+When the wizard finishes, the calendar is displayed with the alarm times set as defined in the wizard.
+
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.6/87-wizard.png" alt="Widget" width="270">
