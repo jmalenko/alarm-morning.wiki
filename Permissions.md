@@ -17,3 +17,7 @@ Required for vibrating when alarm rings.
 **Read calendar (READ_CALENDAR)**
 
 Required to read the calendar events. The information about next appointment is shown while the alarm is ringing.
+
+**Access information about networks (ACCESS_NETWORK_STATE)**
+
+Required by Google Firebase to enable Analytics and Crash reporting.
