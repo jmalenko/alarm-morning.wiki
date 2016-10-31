@@ -62,6 +62,18 @@ When you set and alarm time for a weekday and there are other other weekdays whi
 <img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.5/32-dialog to change others.png" alt="Dialog to change others" width="270">
 
 
+## Check alarm time in the evening of the previous day
+
+Perform the following check every evening: Compare alarm time on the next day and the beginning of the first appointment. If the alarm time is not long enough before the first appointment then notify the user and provide a one-click method to set the alarm time to the proper time.
+
+
+## Night time bell (taps bugle call)
+
+Play a ringtone at a specified time every day. The "church bell" ringtone in played by default.
+
+This is an unobtrusive way of making the user aware of the time. The intention is to make the user go sleep.
+
+
 ## Localization for any region
 
 The appearance respects the regional specifics. On the screenshots above, notice the correct use start of week (Monday vs Sunday), weekdays (eg. Iran has weekend only on Friday), date format (23.12. vs 12/23), time format (22:11 vs 10:11pm) etc.
