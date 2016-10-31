@@ -2,9 +2,9 @@
 
 **Alarm Morning is the smart alarm clock app that makes managing the alarm clock easy.**
 
-Current version is 0.6, released on 2016-08-17. [Change Log](https://github.com/jmalenko/alarm-morning/wiki/Change-Log)
+Current version is 0.7, released on 2016-10-31. [Change Log](https://github.com/jmalenko/alarm-morning/wiki/Change-Log)
 
-Download the [APK](https://github.com/jmalenko/alarm-morning/raw/master/artifact/releases/Alarm%20Morning%20v0.6.apk) or from [<img src="https://play.google.com/intl/en_us/badges/images/apps/en-play-badge.png" alt="Play Store badge" width="170">](https://play.google.com/store/apps/details?id=cz.jaro.alarmmorning).
+Download the [APK](https://github.com/jmalenko/alarm-morning/raw/master/artifact/releases/Alarm%20Morning%20v0.7.apk) or from [<img src="https://play.google.com/intl/en_us/badges/images/apps/en-play-badge.png" alt="Play Store badge" width="170">](https://play.google.com/store/apps/details?id=cz.jaro.alarmmorning).
 
 # Screen shots
 
@@ -19,7 +19,9 @@ Download the [APK](https://github.com/jmalenko/alarm-morning/raw/master/artifact
 **Unique features** that minimize the alarm management and guarantee waking up in the morning:
 * **Set the default alarm time for each weekday**. Most people have regular schedule that is set once (and may be changed for a particular calendar day).
 * **The alarm time for a particular date is derived from the default alarm time of the weekday**. This alarm time can be quickly changed (or disabled).
-* **Mute the alarm when phone moves** (and the alarm is ringing).  This prevents waking up your partner while you are turning the alarm off.
+* **Check alarm time in the evening of the previous day**: Compare the alarm time on the next day and the beginning of the first appointment. If the alarm time is not long enough before the first appointment then notify the user and provide a one-click method to set the alarm time to the proper time.
+* **Night time bell (taps bugle call)**. Play a ringtone at a specified time every day (by default at 10pm) to make the user aware of the time (and make the user go sleep). The "church bell" ringtone in played by default.
+* **Mute the ringing alarm when phone moves**.  This prevents waking up your partner while you are turning the alarm off.
 * **User defined actions while ringing**. Actions include: snooze, dismiss, mute for 10 seconds. Events include: on move, on shake (=on a strong and long move), on flip (device turned upside down), on button press.
 * **Widget** on the home that shows next alarm time (or countdown) and allows a quick change.
 * **Localization**. Correctly use start of week (Monday vs Sunday), weekdays, date format (23.12. vs 12/23), time format (22:11 vs 10:11 pm) etc.
@@ -36,8 +38,6 @@ On the other hand, some of the usual features of the other alarm clock apps are 
 **Features to be implemented** in later versions (during 2016):
 * **Nap alarm**. Quickly set and alarm 30 minutes from now.
 * **Off days**. The alarm is automatically disabled on state or bank holidays. We keep the list of off days for several countries.
-* **Reminds you (at 10pm in the evening) to change the alarm time for the next day**. Useful if you get up at different times.
-* **Check “the alarm is long enough before my first morning appointment” and reminds you**.
 * **Play fire alarm when the maximum period for snoozing elapses**. Makes you really wake up after 30 minutes of snoozing.
 * **Integration with Google Voice**. All you need is to say „set alarm time to eight“.
 * **Integration with Calendar**. Automatically creates short morning appointments. Handles the situation when the appointment is changed in the calendar.
