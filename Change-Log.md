@@ -1,3 +1,12 @@
+# Version 0.7 (released 2016-10-31)
+
+What's in this version:
+* Check alarm time in the evening of the previous day. Include the "church bell" ringtone in the app.
+* Night time bell (taps bugle call)
+* Ring - show location of next meeting
+* Wizard - new slide for "check alarm time" and "nighttime bell"
+* Analytics events and crash reports (Firebase)
+
 # Version 0.6 (released 2016-08-17)
 
 What's in this version:
