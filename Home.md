@@ -19,9 +19,9 @@ Download the [APK](https://github.com/jmalenko/alarm-morning/raw/master/artifact
 **Unique features** that minimize the alarm management and guarantee waking up in the morning:
 * **Set the default alarm time for each weekday**. Most people have regular schedule that is set once (and may be changed for a particular calendar day).
 * **The alarm time for a particular date is derived from the default alarm time of the weekday**. This alarm time can be quickly changed (or disabled).
-* **Check alarm time in the evening of the previous day**: Compare the alarm time on the next day and the beginning of the first appointment. If the alarm time is not long enough before the first appointment then notify the user and provide a one-click method to set the alarm time to the proper time.
-* **Night time bell (taps bugle call)**. Play a ringtone at a specified time every day (by default at 10pm) to make the user aware of the time (and make the user go sleep). The "church bell" ringtone in played by default.
-* **Mute the ringing alarm when phone moves**.  This prevents waking up your partner while you are turning the alarm off.
+* **Check alarm time in the evening of the previous day**: Compare the alarm time on the next day and the beginning of the first appointment. If the alarm time is not long enough before the first appointment then notify the user and provide a one-click method to set the alarm time to the proper time. _Never forget to set the alarm for a dentist appointment!_
+* **Night time bell (taps bugle call)**. Play a ringtone at a specified time every day (by default at 10pm) to make the user aware of the time (and make the user go sleep). The "church bell" ringtone in played by default. _Makes you go to bed!_
+* **Mute the ringing alarm when phone moves**.  This prevents waking up your partner while you are turning the alarm off. _Don't wake your partner!_
 * **User defined actions while ringing**. Actions include: snooze, dismiss, mute for 10 seconds. Events include: on move, on shake (=on a strong and long move), on flip (device turned upside down), on button press.
 * **Widget** on the home that shows next alarm time (or countdown) and allows a quick change.
 * **Localization**. Correctly use start of week (Monday vs Sunday), weekdays, date format (23.12. vs 12/23), time format (22:11 vs 10:11 pm) etc.
