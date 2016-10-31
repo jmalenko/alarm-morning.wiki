@@ -13,7 +13,7 @@ The default alarm time for each weekday can be set on another screen.
 
 <img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.5/30-defaults.png" alt="Default alarm time for each weekday" width="270">
 
-The ring screen appears when the alarm goes off.
+The ring screen appears when the alarm goes off. It shows the information about the next appointment (if there is one).
 
 <img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.5/05-ring.png" alt="Ringing alarm" width="270">
 
