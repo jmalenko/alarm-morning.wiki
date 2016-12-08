@@ -38,7 +38,7 @@ On the other hand, some of the usual features of the other alarm clock apps are 
 * Night display for a desk clock. (There is Android Daydream for that.)
 
 **Features to be implemented** in later versions (during 2016):
-* **Nap alarm**. Quickly set and alarm 30 minutes from now. Will be implemented after implementation of several future alarms during one day.
+* **Nap alarm**. Quickly set and alarm 30 minutes from now. Will be implemented after implementation of **several future alarms during one day**. (Currently only one future alarm is supported.)
 * **Play fire alarm when the maximum period for snoozing elapses**. Makes you really wake up after 30 minutes of snoozing.
 * **Integration with Calendar**. Automatically creates short morning appointments. Handles the situation when the appointment is changed in the calendar.
 
