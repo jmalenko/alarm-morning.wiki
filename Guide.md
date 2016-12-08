@@ -74,6 +74,25 @@ Play a ringtone at a specified time every day. The "church bell" ringtone in pla
 This is an unobtrusive way of making the user aware of the time. The intention is to make the user go sleep.
 
 
+## Voice
+
+Just say „set alarm time for eight“ or "set timer for one hour" or variations. Requires Google Now.
+
+The app shows a full-screen confirmation for a second a then returns to the previous app.
+
+Does Google Now sets the alarm in the default clock app and you want it to set it in Alarm Morning? Follow these steps:
+
+1. Open Settings → Apps → Clock
+
+2. Click Disable
+
+3. Set an alarm by voice via Google Now e.g. by saying "set timer for one hour". Depending on your settings, you may need to start Google Now first and then say the command.
+
+4. Google Now will ask you which of the alarm clock apps you want to use. Choose: always use "Alarm Morning by voice"
+
+5. (Optional) Enable the default Clock app (by performing the steps 1 and 2, just click Enable).
+
+
 ## Localization for any region
 
 The appearance respects the regional specifics. On the screenshots above, notice the correct use start of week (Monday vs Sunday), weekdays (eg. Iran has weekend only on Friday), date format (23.12. vs 12/23), time format (22:11 vs 10:11pm) etc.
