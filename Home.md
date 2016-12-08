@@ -24,7 +24,7 @@ Download the [APK](https://github.com/jmalenko/alarm-morning/raw/master/artifact
 * **Holidays** (Off days). The alarm is automatically disabled on holidays. The list of holidays for most countries is included.
 * **Mute the ringing alarm when phone moves**.  This prevents waking up your partner while you are turning the alarm off. _Don't wake your partner!_
 * **User defined actions while ringing**. Actions include: snooze, dismiss, mute for 10 seconds. Events include: on move, on shake (=on a strong and long move), on flip (device turned upside down), on button press.
-* **Voice**. All you need is to say „set alarm time for eight“ or "set timer for 1 hour". Required Google Now.
+* **Voice**. All you need is to say „set alarm time for eight“ or "set timer for one hour". Requires Google Now.
 * **Widget** on the home that shows next alarm time (or countdown) and allows a quick change.
 * **Localization**. Correctly use start of week (Monday vs Sunday), weekdays, date format (23.12. vs 12/23), time format (22:11 vs 10:11 pm) etc.
 * **Customizable**. Set ring tone or music, max volume, increasing volume (fade in), vibration, snoozing…
