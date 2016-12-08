@@ -1,3 +1,12 @@
+# Version 0.8 (released 2016-12-08)
+
+What's in this version:
+* Holidays - the alarm is off on holidays. The holidays are defined by country.
+* Wizard can be started from Settings. The preset values correspond to current settings (if possible).
+* Google Voice integration ("set alarm for 7am", "set timer for 1 hour").
+* Wizard has a new screen to set holiday.
+* Ring - blink action (snoozed, dismissed) when it's performed.
+
 # Version 0.7 (released 2016-10-31)
 
 What's in this version:
