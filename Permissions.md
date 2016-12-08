@@ -1,5 +1,7 @@
 # Permissions used by Alarm Morning app
 
+The app works correctly even if the user doesn't grant some options. However not allowing some critical options (like run at startup, prevent phone from sleeping, internet access) may lead to cases when the alarm doesn't go off even if the user would expect is to go off.
+
 **Run at startup (RECEIVE_BOOT_COMPLETED)**
 
 Required to set the alarm when device starts.
@@ -21,3 +23,11 @@ Required to read the calendar events. The information about next appointment is 
 **Access information about networks (ACCESS_NETWORK_STATE)**
 
 Required by Google Firebase to enable Analytics and Crash reporting.
+
+** Access to location (ACCESS_FINE_LOCATION)**
+
+Required to get the location. The location determines the holidays in your region.
+
+** Internet access (INTERNET)**
+
+Required to use network. To update the list of holidays.
