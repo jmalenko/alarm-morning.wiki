@@ -21,8 +21,10 @@ Download the [APK](https://github.com/jmalenko/alarm-morning/raw/master/artifact
 * **The alarm time for a particular date is derived from the default alarm time of the weekday**. This alarm time can be quickly changed (or disabled).
 * **Check alarm time in the evening of the previous day**: Compare the alarm time on the next day and the beginning of the first appointment. If the alarm time is not long enough before the first appointment then notify the user and provide a one-click method to set the alarm time to the proper time. _Never forget to set the alarm for a dentist appointment!_
 * **Night time bell (taps bugle call)**. Play a ringtone at a specified time every day (by default at 10pm) to make the user aware of the time (and make the user go sleep). The "church bell" ringtone in played by default. _Makes you go to bed!_
+* **Holidays** (Off days). The alarm is automatically disabled on holidays. The list of holidays for most countries is included.
 * **Mute the ringing alarm when phone moves**.  This prevents waking up your partner while you are turning the alarm off. _Don't wake your partner!_
 * **User defined actions while ringing**. Actions include: snooze, dismiss, mute for 10 seconds. Events include: on move, on shake (=on a strong and long move), on flip (device turned upside down), on button press.
+* **Integration with Google Voice**. All you need is to say „set alarm time for eight“ or "set timer for 1 hour".
 * **Widget** on the home that shows next alarm time (or countdown) and allows a quick change.
 * **Localization**. Correctly use start of week (Monday vs Sunday), weekdays, date format (23.12. vs 12/23), time format (22:11 vs 10:11 pm) etc.
 * **Customizable**. Set ring tone or music, max volume, increasing volume (fade in), vibration, snoozing…
@@ -37,9 +39,7 @@ On the other hand, some of the usual features of the other alarm clock apps are 
 
 **Features to be implemented** in later versions (during 2016):
 * **Nap alarm**. Quickly set and alarm 30 minutes from now.
-* **Off days**. The alarm is automatically disabled on state or bank holidays. We keep the list of off days for several countries.
 * **Play fire alarm when the maximum period for snoozing elapses**. Makes you really wake up after 30 minutes of snoozing.
-* **Integration with Google Voice**. All you need is to say „set alarm time to eight“.
 * **Integration with Calendar**. Automatically creates short morning appointments. Handles the situation when the appointment is changed in the calendar.
 
 
