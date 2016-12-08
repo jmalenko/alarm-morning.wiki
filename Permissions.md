@@ -24,10 +24,10 @@ Required to read the calendar events. The information about next appointment is 
 
 Required by Google Firebase to enable Analytics and Crash reporting.
 
-** Access to location (ACCESS_FINE_LOCATION)**
+**Access to location (ACCESS_FINE_LOCATION)**
 
 Required to get the location. The location determines the holidays in your region.
 
-** Internet access (INTERNET)**
+**Internet access (INTERNET)**
 
 Required to use network. To update the list of holidays.
