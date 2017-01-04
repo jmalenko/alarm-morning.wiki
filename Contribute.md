@@ -2,9 +2,9 @@
 
 You can contribute to this project in many 
 * Tell about Alarm Morning
-* Browse and comment the [issues](https://github.com/jmalenko/alarm-morning/issues), propose new fetures, report bugs
+* Browse and comment the [issues](https://github.com/jmalenko/alarm-morning/issues), propose new features, report bugs
 * Develop
-* Help to translate the app on [Crowdin](https://crowdin.com/project/alarm-morning)
+* Translate the app on [Crowdin](https://crowdin.com/project/alarm-morning)
 * (Later) Discuss with us on XDA thread
 * [Donate via PayPal](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=C5GN2KUKBU2JG) and help to keep this app alive
 
