@@ -115,7 +115,9 @@ Does Google Now sets the alarm in the default clock app and you want it to set i
 
 5. (Optional) Enable the default Clock app (by performing the steps 1 and 2, just click Enable).
 
-For the feedback, the performed action is displayed for a while (half a second).
+## Feedback
+
+The performed action is displayed for a while (half a second).
 
 <img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.9/50-blink snoozed.png" alt="Blink – snooze" width="270">
 <img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.9/51-blink dismiss.png" alt="Blink – dismiss" width="270">
