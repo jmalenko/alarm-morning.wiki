@@ -80,6 +80,10 @@ When you set and alarm time for a weekday and there are other other weekdays whi
 
 Perform the following check every evening: Compare alarm time on the next day and the beginning of the first appointment. If the alarm time is not long enough before the first appointment then notify the user and provide a one-click method to set the alarm time to the proper time.
 
+In the following screenshots, first, you see that the next alarm time is at 7:00 as displayed in the widget. Second, the at 22:00, the check is performed and a notification about the appointment is displayed. Third, the user touches the "Set..." button and a dialog appears. Fourth, after choosing the time, the alarm time is set and the user is returned to the active application. In the widget, you see that the alarm time really changed to 6:15.
+
+The user may have saved one click bu touching the "Set to 6:15" button in the notification (the time span between the alarm time and the beginning of the first appointment is configurable in the setting).
+
 <img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.9/90-check alarm time - before.png" alt="Check alarm time – notification" width="270">
 <img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.9/91-check alarm time - notification.png" alt="Check alarm time – dialog" width="270">
 <img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.9/92-check alarm time - set time.png" alt="Check alarm time – new value" width="270">
