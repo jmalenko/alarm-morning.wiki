@@ -17,10 +17,7 @@ The ring screen appears when the alarm goes off. It shows the information about 
 
 <img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.9/05-ring.png" alt="Ringing alarm" width="270">
 
-After performing and action a screen appears for a while (half a second) telling you whats next.
-
-<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.9/50-blink snoozed.png" alt="Blink – snooze" width="270">
-<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.9/51-blink dismiss.png" alt="Blink – dismiss" width="270">
+After performing and action a screen appears for a while (half a second) telling you whats next – see the Feedback section.
 
 There are many well thought-out features: The alarm always rings at the peak of minutes (when the second is null). If you keep the alarm ringing for e.g. 20 seconds and snooze it (for 10 minutes as defined in settings), then the next alarm will effectively ring after 9 minutes and 40 seconds. This is useful because you know the exact time including seconds when the alarm goes off. 
 
