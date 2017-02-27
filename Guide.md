@@ -73,6 +73,15 @@ When you set and alarm time for a weekday and there are other other weekdays whi
 <img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.9/32-dialog to change others.png" alt="Dialog to change others" width="270">
 
 
+## Holidays
+
+Alarm will NOT ring on holidays. The holiday calendar can be selected in the settings; there is a smart location detection so the best holiday calendar will be pre-selected for you.
+
+In the following screenshot the alarm is off on Thursday, December 25 because it is Christmas in the United Kingdom (regardless of the 7:00 default alarm time on Thursdays).
+
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.9/22-calendar with holiday.png" alt="Calendar with holidays" width="270">
+
+
 ## Check alarm time in the evening of the previous day
 
 Perform the following check every evening: Compare alarm time on the next day and the beginning of the first appointment. If the alarm time is not long enough before the first appointment then notify the user and provide a one-click method to set the alarm time to the proper time.
