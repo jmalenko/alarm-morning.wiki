@@ -1,3 +1,9 @@
+# Version 0.9 (released 2017-02-27)
+
+What's in this version:
+- Polishing and bug fixes across whole app.
+- Holidays - Preselect country according to device location.
+
 # Version 0.8 (released 2016-12-08)
 
 What's in this version:
