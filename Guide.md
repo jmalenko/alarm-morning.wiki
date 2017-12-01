@@ -172,8 +172,8 @@ The wizard is displayed on first start and lets the user quickly set the key set
 <img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.9/85-wizard.png" alt="Widget" width="270">
 <img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.9/86-wizard.png" alt="Widget" width="270">
 <img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.9/87-wizard.png" alt="Widget" width="270">
-<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.6/88-wizard.png" alt="Widget" width="270">
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.9/88-wizard.png" alt="Widget" width="270">
 
 When the wizard finishes, the calendar is displayed with the alarm times set as defined in the wizard.
 
-<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.6/89-calendar after wizard.png" alt="Widget" width="270">
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.9/89-calendar after wizard.png" alt="Widget" width="270">
