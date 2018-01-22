@@ -40,6 +40,28 @@ The screens are accessible from the menu.
 
 # Features
 
+## The morning alarm
+
+The morning alarm time depends on:
+1. Default alarm times for each weekday
+2. Holidays
+
+The automatic alarm time can be changed (or disabled) manually.
+
+
+## One-time alarm
+
+You can add an one-time alarm via a context menu.
+
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.91/101-calendar with one-time alarm.png" alt="Calendar with one-time alarm" width="270">
+
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.91/102-calendar with 2 one-time alarms.png" alt="Calendar with two one-time alarms" width="270">
+
+All the standard features work (notifications, time to next alarm):
+
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.91/103-calendar with 2 one-time alarms, 1st is dismissed.png" alt="Calendar with two one-time alarms, the 1st is dismissed" width="270">
+
+
 ## Time to next alarm
 
 Next to the day with the upcoming alarm, there is a "time to next alarm" indicator which is constantly updated. The indicator shows only the most significant units (days, hours, minutes).
@@ -61,7 +83,7 @@ You can adjust the alarm time after touching on the particular day. The fact tha
 
 By touching and holding you display a context menu from the alarm can be disabled.
 
-<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.9/20-calendar context menu.png" alt="Calendar context menu" width="270">
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.91/20-calendar context menu.png" alt="Calendar context menu" width="270">
 <img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.9/31-defaults context menu.png" alt="Defaults context menu" width="270">
 
 When you set and alarm time for a particular date, then a toast (a message in the lower part of the screen that blinks for few seconds) is displayed with "time to the alarm".
