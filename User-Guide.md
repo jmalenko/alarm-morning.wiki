@@ -62,7 +62,7 @@ All the standard features work (notifications, time to next alarm):
 <img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.91/103-calendar with 2 one-time alarms, 1st is dismissed.png" alt="Calendar with two one-time alarms, the 1st is dismissed" width="270">
 
 
-## Time to next alarm
+## Calendar with time to next alarm
 
 Next to the day with the upcoming alarm, there is a "time to next alarm" indicator which is constantly updated. The indicator shows only the most significant units (days, hours, minutes).
 
@@ -78,13 +78,14 @@ When the alarm is passed (was dismissed) then that particular day is disabled.
 
 You can adjust the alarm time after touching on the particular day. The fact that the alarm time is changed (and differs from the default alarm time) is indicated by the word "Changed".
 
-<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.9/09-change time.png" alt="Change time" width="270">
-<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.9/10-calendar with changed alarm.png" alt="Calendar with a changed time" width="270">
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.9/09-change time.png" alt="Change time – current time" width="270">
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.9/10-change time.png" alt="Change time – new time" width="270">
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.9/11-calendar with changed alarm.png" alt="Calendar with a changed time" width="270">
 
 By touching and holding you display a context menu from the alarm can be disabled.
 
 <img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.91/20-calendar context menu.png" alt="Calendar context menu" width="270">
-<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.9/31-defaults context menu.png" alt="Defaults context menu" width="270">
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.9/35-defaults context menu.png" alt="Defaults context menu" width="270">
 
 When you set and alarm time for a particular date, then a toast (a message in the lower part of the screen that blinks for few seconds) is displayed with "time to the alarm".
 
