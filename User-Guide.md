@@ -38,7 +38,7 @@ Some settings are very customized.
 
 The screens are accessible from the menu.
 
-<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.9/19-menu.png" alt="Menu" width="270">
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.91/19-menu.png" alt="Menu" width="270">
 
 # Features
 
@@ -91,7 +91,7 @@ By touching and holding you display a context menu from the alarm can be disable
 
 When you set and alarm time for a particular date, then a toast (a message in the lower part of the screen that blinks for few seconds) is displayed with "time to the alarm".
 
-<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.9/21-toast about the changed alarm.png" alt="Toast about the changed alarm" width="270">
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.91/21-toast about the changed alarm.png" alt="Toast about the changed alarm" width="270">
 
 When you set and alarm time for a weekday and there are other other weekdays which were set to the same alarm time, then a dialogue asks to change the alarm time on such weekdays as well.
 
