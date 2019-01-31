@@ -32,9 +32,9 @@ There are many settings.
 
 The settings are very customized.
 
-<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.9/45-settings - actions on device move.png" alt="Settings – actions on device move" width="240">
-<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.9/46-settings - holidays.png" alt="Settings – holidays" width="240">
-<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.9/47-settings - nap time.png" alt="Settings – nap time" width="240">
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.9/45-settings - actions on device move.png" alt="Settings – actions on device move" width="235">
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.9/46-settings - holidays.png" alt="Settings – holidays" width="235">
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.9/47-settings - nap time.png" alt="Settings – nap time" width="235">
 
 The screens are accessible from the menu.
 
