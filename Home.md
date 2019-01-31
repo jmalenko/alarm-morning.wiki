@@ -8,8 +8,8 @@ Download the [APK](https://github.com/jmalenko/alarm-morning/raw/master/artifact
 
 # Screen shots
 
-<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.5/01-calendar.png" alt="Alarm times for each calendar date" width="170">
-<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.5/30-defaults.png" alt="Default alarm time for each weekday" width="170">
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.91/01-calendar.png" alt="Alarm times for each calendar date" width="170">
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.91/30-defaults.png" alt="Default alarm time for each weekday" width="170">
 <img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.5/05-ring.png" alt="Ringing alarm" width="170">
 <img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.5/40-settings.png" alt="Settings" width="170">
 
