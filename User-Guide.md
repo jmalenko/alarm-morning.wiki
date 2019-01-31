@@ -158,7 +158,7 @@ A notification informs about unusual situations.
 
 ## Alarm clock supported by Android
 
-In recent versions, Android supports the alarm clock. Information about such an alarm clock is displayed at prominent system places. like lock screen and notification.
+In recent versions, Android supports the alarm clock. Information about such an alarm clock is displayed at prominent system places like lock screen and notification. Touching the alarm time opens the Alarm Morning app.
 
 <img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.9/60-system alarm clock in lock screen.png" alt="System alarm clock in lock screen" width="230">
 <img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.5/61-system alarm clock in notifications.png" alt="System alarm clock in notifications" width="230">
