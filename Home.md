@@ -18,12 +18,14 @@ Download the [APK](https://github.com/jmalenko/alarm-morning/raw/master/artifact
 
 **Unique features** that minimize the alarm management and guarantee waking up in the morning:
 * **Set the default alarm time for each weekday**. Most people have regular schedule that is set once (and may be changed for a particular calendar day).
-* **The alarm time for a particular date is derived from the default alarm time of the weekday**. This alarm time can be quickly changed (or disabled).
+  - **The alarm time for a particular date is derived from the default alarm time of the weekday**. This alarm time can be quickly changed (or disabled).
+* **One-time alarms**. Add an alarm at any time and day. Each one-time alarm can have a note. 
+  - **Nap alarm**. Set an alarm 30 minutes from now with two touches.
 * **Check alarm time in the evening of the previous day**: Compare the alarm time on the next day and the beginning of the first appointment. If the alarm time is not long enough before the first appointment then notify the user and provide a one-click method to set the alarm time to the proper time. _Never forget to set the alarm for a dentist appointment!_
 * **Night time bell (taps bugle call)**. Play a ringtone at a specified time every day (by default at 10pm) to make the user aware of the time (and make the user go sleep). The "church bell" ringtone in played by default. _Makes you go to bed!_
 * **Holidays** (Off days). The alarm is automatically disabled on holidays. The list of holidays for most countries is included.
-* **Mute the ringing alarm when phone moves**.  This prevents waking up your partner while you are turning the alarm off. _Don't wake your partner!_
 * **User defined actions while ringing**. Actions include: snooze, dismiss, mute for 10 seconds. Events include: on move, on shake (=on a strong and long move), on flip (device turned upside down), on button press.
+  - **Mute the ringing alarm when phone moves**.  This prevents waking up your partner while you are turning the alarm off. _Don't wake your partner!_
 * **Voice**. All you need is to say „set alarm time for eight“ or "set timer for one hour". Requires Google Now.
 * **Widget** on the home that shows next alarm time (or countdown) and allows a quick change.
 * **Localization**. Correctly use start of week (Monday vs Sunday), weekdays, date format (23.12. vs 12/23), time format (22:11 vs 10:11 pm) etc.
@@ -38,7 +40,6 @@ On the other hand, some of the usual features of the other alarm clock apps are 
 * Night display for a desk clock. (There is Android Daydream for that.)
 
 **Features to be implemented** in later versions:
-* **Nap alarm**. Quickly set and alarm 30 minutes from now. Will be implemented after implementation of **several future alarms during one day**. (Currently only one future alarm is supported.)
 * **Play fire alarm when the maximum period for snoozing elapses**. Makes you really wake up after 30 minutes of snoozing.
 * **Integration with Calendar**. Automatically creates short morning appointments. Handles the situation when the appointment is changed in the calendar.
 
