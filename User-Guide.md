@@ -4,6 +4,7 @@
 2. Optional: Change alarm time for a particular calendar date.
 
 Plus, you can add one-time alarms via the *+* icon on top-right or via the context menu *Add alarm*..
+
 # Main screens
 
 The main screen is Calendar. Here you see the alarms for each calendar day. The alarm times are derived from the defaults (see second screen) and may be changed for a particular calendar day.
@@ -22,22 +23,7 @@ After performing and action a screen appears for a while (half a second) telling
 
 There are many well thought-out features: The alarm always rings at the peak of minutes (when the second is null). If you keep the alarm ringing for e.g. 20 seconds and snooze it (for 10 minutes as defined in settings), then the next alarm will effectively ring after 9 minutes and 40 seconds. This is useful because you know the exact time including seconds when the alarm goes off. 
 
-## Settings
-
-There are many settings.
-
-<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.9/40-settings.png" alt="Settings" width="230">
-<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.9/41-settings.png" alt="Settings" width="230">
-<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.9/42-settings.png" alt="Settings" width="230">
-<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.9/43-settings.png" alt="Settings" width="230">
-
-The settings are very customized.
-
-<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.9/45-settings - actions on device move.png" alt="Settings – actions on device move" width="230">
-<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.9/46-settings - holidays.png" alt="Settings – holidays" width="230">
-<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.9/47-settings - nap time.png" alt="Settings – nap time" width="230">
-
-The screens are accessible from the menu.
+All the features are accessible from the menu.
 
 <img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.91/19-menu.png" alt="Menu" width="230">
 
@@ -54,15 +40,11 @@ The derived alarm time can be changed (or disabled) manually.
 
 ## One-time alarm
 
-You can add an one-time alarm via a context menu.
+You can add one-time alarms via the *+* icon on top-right or via the context menu *Add alarm*..
 
 <img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.91/101-calendar with one-time alarm.png" alt="Calendar with one-time alarm" width="230">
 
 <img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.91/102-calendar with 2 one-time alarms.png" alt="Calendar with two one-time alarms" width="230">
-
-All the standard features work (notifications, time to next alarm):
-
-<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.91/103-calendar with 2 one-time alarms, 1st is dismissed.png" alt="Calendar with two one-time alarms, the 1st is dismissed" width="230">
 
 
 ## Calendar with time to next alarm
@@ -94,9 +76,9 @@ When you set and alarm time for a particular date, then a toast (a message in th
 
 <img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.91/21-toast about the changed alarm.png" alt="Toast about the changed alarm" width="230">
 
-When you set and alarm time for a weekday and there are other other weekdays which were set to the same alarm time, then a dialogue asks to change the alarm time on such weekdays as well.
+While setting the default alarm times, if you set the alarm time for a weekday and there are other other weekdays which were set to the same alarm time, then a dialogue allows you to change the alarm time on such weekdays as well.
 
-<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.9/32-dialog to change others.png" alt="Dialog to change others" width="230">
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.9/33-defaults with one changed and dialog to change others.png" alt="Dialog to change others" width="230">
 
 
 ## Holidays
@@ -187,7 +169,8 @@ The widget shows the alarm time of the next alarm. After clicking the calendar i
 
 <img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.9/70-widget.png" alt="Widget" width="230">
 
-## Wizard
+
+# Wizard
 
 The wizard is displayed on first start and lets the user quickly set the key settings.
 
@@ -203,3 +186,19 @@ The wizard is displayed on first start and lets the user quickly set the key set
 When the wizard finishes, the calendar is displayed with the alarm times set as defined in the wizard.
 
 <img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.9/89-calendar after wizard.png" alt="Widget" width="230">
+
+
+# Settings
+
+There are many settings.
+
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.9/40-settings.png" alt="Settings" width="230">
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.9/41-settings.png" alt="Settings" width="230">
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.9/42-settings.png" alt="Settings" width="230">
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.9/43-settings.png" alt="Settings" width="230">
+
+The settings are very customized.
+
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.9/45-settings - actions on device move.png" alt="Settings – actions on device move" width="230">
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.9/46-settings - holidays.png" alt="Settings – holidays" width="230">
+<img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.9/47-settings - nap time.png" alt="Settings – nap time" width="230">
