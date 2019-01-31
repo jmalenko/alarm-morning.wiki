@@ -13,13 +13,15 @@ The default alarm time for each weekday can be set on another screen.
 
 <img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.9/30-defaults.png" alt="Default alarm time for each weekday" width="270">
 
-The ring screen appears when the alarm goes off. It shows the information about the next appointment (if there is one).
+The ring screen appears when the alarm goes off. It shows the information about the next appointment if there is one. It shows the one-time alarm note (if this alarm is one-time alarm and has a note).
 
 <img src="https://raw.githubusercontent.com/jmalenko/alarm-morning/master/artifact/screenshots/v0.9/05-ring.png" alt="Ringing alarm" width="270">
 
 After performing and action a screen appears for a while (half a second) telling you whats next – see the Feedback section.
 
 There are many well thought-out features: The alarm always rings at the peak of minutes (when the second is null). If you keep the alarm ringing for e.g. 20 seconds and snooze it (for 10 minutes as defined in settings), then the next alarm will effectively ring after 9 minutes and 40 seconds. This is useful because you know the exact time including seconds when the alarm goes off. 
+
+## Settings
 
 There are many settings.
 
@@ -46,7 +48,7 @@ The morning alarm time depends on:
 1. Default alarm times for each weekday
 2. Holidays
 
-The automatic alarm time can be changed (or disabled) manually.
+The derived alarm time can be changed (or disabled) manually.
 
 
 ## One-time alarm
