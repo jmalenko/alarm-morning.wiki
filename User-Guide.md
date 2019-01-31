@@ -1,8 +1,9 @@
-# How to use
+# How set the morning alarm
 
-1. Set the default alarm time for each weekday.
+1. Set the default alarm time for each weekday in *Menu → Default alarms*
 2. Optional: Change alarm time for a particular calendar date.
 
+Plus, you can add one-time alarms via the *+* icon on top-right or via the context menu *Add alarm*..
 # Main screens
 
 The main screen is Calendar. Here you see the alarms for each calendar day. The alarm times are derived from the defaults (see second screen) and may be changed for a particular calendar day.
