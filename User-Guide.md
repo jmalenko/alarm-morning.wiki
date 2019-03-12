@@ -117,7 +117,23 @@ Just say „set alarm time for eight“ or "set timer for one hour" or variation
 
 The app shows a full-screen confirmation for a second a then returns to the previous app.
 
-Does Google Now sets the alarm in the default clock app and you want it to set it in Alarm Morning? Follow these steps:
+To do this			| Say "Ok Google" or “Hey Google”, then...
+--------------------------------|------------------------------------------
+Set new alarm			| "Set alarm for 6am”
+.				| "Set alarm for 6am tomorrow”
+Set alarm with name		| ~~“Set an alarm for 7 am called Medicine”~~
+~~Set recurring alarm~~		| ~~"Set alarm for 7am every day of the week”~~
+Ask about existing alarm	| ~~"When is my alarm set for?”~~
+.				| ~~“When is my Friday alarm?”~~
+.				| ~~"When is my medicine alarm?"~~
+Ask about all alarms		| ~~“What alarms are set?”~~
+Cancel an existing alarm	| ~~"Cancel my alarm"~~
+.				| ~~"Cancel my medicine alarm”~~
+Stop a ringing alarm		| ~~"Stop"~~
+Snooze				| ~~"Snooze"~~
+,				| ~~“Snooze for 10 minutes.”~~
+
+Troubleshooting: Does Google Now sets the alarm in the default clock app and you want it to set it in Alarm Morning? Follow these steps:
 
 1. Open Settings → Apps → Clock.
 
