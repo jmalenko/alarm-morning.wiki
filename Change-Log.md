@@ -3,6 +3,7 @@
 What's in this version:
 * Added one-time alarms. You can have several alarms during one day.
 * Added auto-snooze and auto-dismiss after a period of time
+* Set snooze time when snoozing. (Move the snooze button to a direction like minutes on the clock)
 * Several bug fixes
 * Added translations (crowd-translated via Crowdin.com at https://crowdin.com/project/alarm-morning): 
   * Balinese
