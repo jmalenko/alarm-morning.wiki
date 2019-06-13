@@ -29,7 +29,7 @@ Download the [APK](https://github.com/jmalenko/alarm-morning/raw/master/artifact
 * **Voice**. All you need is to say „set alarm time for eight“ or "set timer for one hour". Requires Google Now.
 * **Widget** on the home that shows next alarm time (or countdown) and allows a quick change.
 * **Localization**. Correctly use start of week (Monday vs Sunday), weekdays, date format (23.12. vs 12/23), time format (22:11 vs 10:11 pm) etc.
-* **Customizable**. Set ring tone or music, max volume, increasing volume (fade in), vibration, snoozing…
+* **Customizable**. Set ring tone or music, max volume, increasing volume (fade in), vibration, snooze time, auto-snooze, auto-dismiss…
 * **First run wizard**. Quickly set alarm time on workdays, action while ringing and allow permissions.
 * **Reliable**. Several technological checks to make sure he alarm goes off.
 
