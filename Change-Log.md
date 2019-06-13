@@ -1,8 +1,32 @@
+# Version 0.92 (released 2019-06-13)
+
+What's in this version:
+* Added one-time alarms. You can have several alarms during one day.
+* Added auto-snooze and auto-dismiss after a period of time
+* Several bug fixes
+* Added translations (crowd-transalted via Crowdin.com at https://crowdin.com/project/alarm-morning): 
+  * Balinese
+  * Chinese Simplified
+  * Chinese Traditional
+  * Chinese Traditional, Hong Kong
+  * Chinese Traditional, Singapore
+  * Dutch
+  * Macedonian (FYROM)
+  * Polish
+  * Portuguese
+  * Romanian
+  * Spanish
+  * Spanish, Colombia
+
+# Version 0.91
+
+Unreleased, for testing only.
+
 # Version 0.9 (released 2017-02-27)
 
 What's in this version:
-- Polishing and bug fixes across whole app.
-- Holidays - Preselect country according to device location.
+* Polishing and bug fixes across whole app.
+* Holidays - Preselect country according to device location.
 
 # Version 0.8 (released 2016-12-08)
 
