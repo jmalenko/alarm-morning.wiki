@@ -4,7 +4,7 @@ What's in this version:
 * Added one-time alarms. You can have several alarms during one day.
 * Added auto-snooze and auto-dismiss after a period of time
 * Several bug fixes
-* Added translations (crowd-transalted via Crowdin.com at https://crowdin.com/project/alarm-morning): 
+* Added translations (crowd-translated via Crowdin.com at https://crowdin.com/project/alarm-morning): 
   * Balinese
   * Chinese Simplified
   * Chinese Traditional
