@@ -2,7 +2,7 @@
 
 **Alarm Morning is the smart alarm clock app that makes managing the alarm clock easy.**
 
-Current version is 0.92, released on 2019-06-13. [Change Log](https://github.com/jmalenko/alarm-morning/wiki/Change-Log)
+Current version is 0.93, released on 2019-08-12. [Change Log](https://github.com/jmalenko/alarm-morning/wiki/Change-Log)
 
 Download the [APK](https://github.com/jmalenko/alarm-morning/raw/master/artifact/releases/Alarm%20Morning-latest.apk) or install from [<img src="https://play.google.com/intl/en_us/badges/images/apps/en-play-badge.png" alt="Play Store badge" width="170">](https://play.google.com/store/apps/details?id=cz.jaro.alarmmorning).
 
