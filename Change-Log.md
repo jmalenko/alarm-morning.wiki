@@ -1,3 +1,13 @@
+# Version 0.93 (released 2019-08-08)
+
+What's in this version:
+* Check alarm time – Watch for new events and check alarm time accordingly. Use only between check alarm time and alarm time.
+* Auto snooze and auto-dismiss
+* Use snooze button to set the snooze period – Press and hold the snooze button, then drag in a direction (like minutes on a clock), release the button.
+* Leaving the app when the alarm is ringing invokes snooze.
+* Added details to analytics – number of snoozes…
+
+
 # Version 0.92 (released 2019-06-13)
 
 What's in this version:
