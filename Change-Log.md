@@ -1,3 +1,10 @@
+# Version 0.91 (released 2019-10-16)
+
+What's in this version:
+* Re-implementation of move and shake gesture detection
+* Little tweaks
+
+
 # Version 0.93 (released 2019-08-08)
 
 What's in this version:
